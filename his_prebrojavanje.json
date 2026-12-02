@@ -1,34 +1,14 @@
 {
   "lekari": [
     "20289", // Prof. dr Dragan Kovačević
-   // "27340", // dr Filip Ađić
-   // "28700", // Asist. dr Srđan Maletin
-   // "27330", // Dr Stefan Andrić
-   // "27070", // dr Dalibor Somer
-   // "28870", // Dr Vladimir Knezović
-   // "28586" // Dr Lućia Simona Perić
+   "27340", // dr Filip Ađić
+   "28700", // Asist. dr Srđan Maletin
+   "27330", // Dr Stefan Andrić
+   "27070", // dr Dalibor Somer
+   "28870", // Dr Vladimir Knezović
+   "28586" // Dr Lućia Simona Perić
   ],
   "oznakePodepizoda": [
-    "PAC",
-    "ICD",
-    "CRT",
-    "ICT",
-    "CSP",
-    "MPM",
-    "EEL",
-    "IEE",
-    "ZPM",
-    "ZIC",
-    "ZCR",
-    "ZCD",
-    "HRC",
-    "ILR",
-    "SCD",
-    "SSD",
-    "EXL",
-    "EFI",
-    "RFA",
-    "KRA",
-    "PFA"
+    "PAC"
   ]
 }
